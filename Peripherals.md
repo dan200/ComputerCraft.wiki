@@ -12,7 +12,7 @@ Speakers are a block which allow computers to play muisic in world. They can be 
 ### `speaker.playNote(instrument: string[, volume:number[, pitch:number]]): boolean`
 Play a note with the given volume and pitch. 
 
-The instrument name corresponds to those provided by [Note Blocks](https://minecraft.gamepedia.com/Note_Block#Instruments). It may be one of the following strings: `harp`, `bass`, `pling`, `basedrum`, `bell`, `chime`, `flute`, `guitar`, `hat`, `snare` or`xylophone`.
+The instrument name corresponds to those provided by [Note Blocks](https://minecraft.gamepedia.com/Note_Block#Instruments). It may be one of the following strings: `harp`, `bass`, `snare`, `hat`, `pling`, `basedrum` And for 1.12 and up the following sounds are also available: `bell`, `chime`, `flute`, `guitar` and `xylophone`.
 
 Volume may be any number between 0 and 3 inclusive. 1 is the default, with 3 being the volume of a normal note block. Like note blocks, a higher volume does not imply a louder sound, merely that it can be heard further away.
 
