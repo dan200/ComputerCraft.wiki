@@ -1,5 +1,9 @@
 ### Welcome to the GitHub Computercraft wiki!
-The aim of this Wiki is not to teach ComputerCraft's Lua, but to teach new contributors how to properly contribute to and understand Dan's code. Additionally, information about newly added peripherals such as functions and arguments will be added to the Peripherals page.
+The aim of this Wiki is not to teach ComputerCraft's Lua, however it aims to:
+
+* Teach new contributors how to properly contribute to and understand Dan's code.
+* Provide information about newly added peripherals such as functions and arguments on the Peripherals page
+* Document changes to built in APIs such as the Term API. Changes will be displayed on a page with the same name as the API
 
 
 _Please continue_
