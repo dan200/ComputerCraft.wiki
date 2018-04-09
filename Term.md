@@ -1,4 +1,5 @@
 Here are the new functions that aren't explained in the original wiki.
+---
 
 ## term.setPaletteColor
 `term.setPaletteColor(color, r, g, b)` returns **nil**
