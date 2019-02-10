@@ -3,7 +3,7 @@ Here is a list of peripherals which have been added or modified.
 ---
 # Speakers
 
-Speakers are a block which allow computers to play muisic in world. They can be wrapped as peripherals (with name `speaker`) and used as upgrades for pocket computers and turtles.
+Speakers are a block which allow computers to play music in world. They can be wrapped as peripherals (with name `speaker`) and used as upgrades for pocket computers and turtles.
 
 ## Configuration
  - `maxNotesPerTick = 8`: The maximum number of notes which can be played in a single tick.
